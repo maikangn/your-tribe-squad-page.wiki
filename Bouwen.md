@@ -25,7 +25,7 @@ Daarnaast was ik een tijdje bezig geweest met het verticaal krijgen van de horiz
 }
 ```
 
-Met ```display: grid;``` heb ik onder andere een verticale layout gecreeërd. En met ```scroll-snap-type: y mandatory and overscroll-behavior-y: contain``` heb ik de snap effect gemaakt bij een verticale scroll.
+Met ```display: grid;``` heb ik onder andere een verticale layout gecreeërd. En met ```scroll-snap-type: y mandatory``` en ```overscroll-behavior-y: contain``` heb ik de snap effect gemaakt bij een verticale scroll.
 
 <BR> 
 
