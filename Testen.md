@@ -1,4 +1,4 @@
-Bij het testen heb ik gekeken of de website responsive was zoals behoren. Het had alleen nog kleine aanpassingen nodig zoals: <BR> 
+Bij het testen heb ik gekeken of de website responsive was zoals behoren. Het had alleen nog kleine aanpassingen in de media query nodig zoals: <BR> 
 ```
 img{
     max-width: 100%;
