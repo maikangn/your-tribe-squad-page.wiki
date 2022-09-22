@@ -6,6 +6,6 @@ We hebben voor inspiratie samen gekeken naar andere websites op internet. Uitein
 
 <BR>
 
-* Na de les over responsive design, heb ik alvast een ontwerp schetsen voor op mobiele weergave en tablet.
+* Na de les over responsive design, heb ik alvast een ontwerp geschetst voor op mobiele weergave en tablet.
 ![image](https://user-images.githubusercontent.com/112856292/191826962-21a756e6-02f7-44c1-8937-5d422bb3e158.png)
 
