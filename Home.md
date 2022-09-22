@@ -8,3 +8,5 @@ Het bestaat uit de volgende onderdelen van de Development Life Cycle:
 3. Bouwen
 4. Integreren
 5. Testen
+
+Hier is de link naar de gezamenlijke wiki: [https://github.com/jtoufik/your-tribe-squad-page/wiki](https://github.com/jtoufik/your-tribe-squad-page/wiki)
