@@ -14,3 +14,5 @@ We hebben voor inspiratie samen gekeken naar andere websites op internet. Uitein
 * CSS breakdownschets
 
 ![image](https://user-images.githubusercontent.com/112856590/189990584-1155523a-f93c-4192-be5e-f102c9a76b4d.png)
+
+Na de les over HTML semantiek kwam ik er pas achter dat het formeel gezien het beste is om gebruik te maken van unordered lists om afbeeldingen naast elkaar te laten weergeven, in plaats van met divs.
