@@ -9,3 +9,8 @@ We hebben voor inspiratie samen gekeken naar andere websites op internet. Uitein
 * Na de les over responsive design, heb ik alvast een ontwerp geschetst voor op mobiele weergave en tablet.
 ![image](https://user-images.githubusercontent.com/112856292/191826962-21a756e6-02f7-44c1-8937-5d422bb3e158.png)
 
+<BR>
+
+* CSS breakdownschets
+
+![image](https://user-images.githubusercontent.com/112856590/189990584-1155523a-f93c-4192-be5e-f102c9a76b4d.png)
