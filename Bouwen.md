@@ -8,14 +8,14 @@ Toen ik het veranderde naar <BR>
 
 ### Vertical scroll snap
 Daarnaast was ik een tijdje bezig geweest met het verticaal krijgen van de horizontale scroll snap. Dat is gelukt met onderstaande code:
-```
+```CSS
 .x.mandatory-scroll-snapping {
   scroll-snap-type: y mandatory;
   overflow-y: scroll;
   overflow-x: hidden; /*Horizontale scroll verwijderen*/
 }
 ```
-```
+```CSS
 .container {
   overflow-y: auto;
   overscroll-behavior-y: contain;
